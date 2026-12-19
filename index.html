@@ -76,23 +76,6 @@ button,select,input{font:inherit;font-size:16px}
 </header>
 
 <main id="body" hidden>
-<section class="band angles">
-<style>
-.angles{background:var(--warm)}
-.angles h2{font-size:clamp(24px,3vw,34px);margin-bottom:8px}
-.angles .lede{margin:0 0 20px;color:var(--mut)}
-.alist{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));list-style:none;margin:0;padding:0}
-.alist li{background:var(--bg);border-radius:14px;padding:18px 20px}
-.alist h3{font-size:19px;margin-bottom:8px;color:var(--acct)}
-.alist p{margin:0;color:var(--mut)}
-</style>
-<div class="wrap">
-  <h2 data-zh="特刊选题方向">Special Issue angles</h2>
-  <p class="lede" data-zh="本周新闻提示的特刊选题">Topic ideas this week's news suggests for new Special Issues</p>
-  <ul class="alist" id="alist"></ul>
-</div>
-</section>
-
 <section class="band" id="news">
 <style>
 .nhead{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between;margin-bottom:16px}
@@ -119,7 +102,7 @@ button,select,input{font:inherit;font-size:16px}
 </style>
 <div class="wrap">
   <div class="nhead">
-    <h2 data-zh="本周其他新闻">More this week</h2>
+    <h2 data-zh="本周热点新闻">Top News This Week</h2>
     <div class="tools">
       <label class="vh" for="q">Search this week</label>
       <input id="q" type="search" placeholder="Search this week" data-zh-ph="搜索本周新闻">
@@ -128,6 +111,23 @@ button,select,input{font:inherit;font-size:16px}
   </div>
   <div class="chips" id="chips" role="group" aria-label="Filter by section"></div>
   <ul id="list"></ul>
+</div>
+</section>
+
+<section class="band angles">
+<style>
+.angles{background:var(--warm)}
+.angles h2{font-size:clamp(24px,3vw,34px);margin-bottom:8px}
+.angles .lede{margin:0 0 20px;color:var(--mut)}
+.alist{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));list-style:none;margin:0;padding:0}
+.alist li{background:var(--bg);border-radius:14px;padding:18px 20px}
+.alist h3{font-size:19px;margin-bottom:8px;color:var(--acct)}
+.alist p{margin:0;color:var(--mut)}
+</style>
+<div class="wrap">
+  <h2 data-zh="特刊选题方向">Special Issue angles</h2>
+  <p class="lede" data-zh="本周新闻提示的特刊选题">Topic ideas this week's news suggests for new Special Issues</p>
+  <ul class="alist" id="alist"></ul>
 </div>
 </section>
 
