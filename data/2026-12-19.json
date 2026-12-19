@@ -8,168 +8,179 @@
   "items": [
     {
       "rank": 1,
-      "headline": "Bundibugyo Ebola outbreak in DRC passes 13,390 confirmed cases as three vaccines are tested in Tumaini trial",
-      "headlineZh": "刚果（金）本迪布焦埃博拉疫情确诊超过13,390例，Tumaini试验同时评估三款疫苗",
+      "headline": "Moderna and Merck's personalized mRNA cancer vaccine clears interim bar in bladder cancer",
+      "headlineZh": "Moderna与默沙东个体化mRNA癌症疫苗在膀胱癌试验中达到期中门槛",
+      "section": "Vaccination Against Cancer and Chronic Diseases",
+      "type": "Clinical trial",
+      "summary": "On 17 December the companies said intismeran autogene plus Keytruda met a prespecified disease-free survival threshold at an interim analysis of the 210-patient Phase 2 INTerpath-005 trial in resected muscle-invasive bladder cancer, without formal statistical testing or a disclosed effect size. Moderna shares rose about 30% premarket, and RBC analysts called an upcoming kidney cancer readout the key gating event for the program.",
+      "summaryZh": "两家公司于12月17日宣布，在纳入210例术后肌层浸润性膀胱癌患者的2期INTerpath-005试验期中分析中，intismeran autogene联合Keytruda达到预设的无病生存期门槛，但未进行正式统计检验，也未公布效应量。Moderna股价盘前上涨约30%，RBC分析师认为即将公布的肾癌试验数据才是该项目的关键节点。",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/drug-development/kidney-cancer-is-gating-event-for-merck-modernas-mrna-jab-as-bladder-cancer-trial-continues"
+    },
+    {
+      "rank": 2,
+      "headline": "Bundibugyo Ebola outbreak in DRC passes 13,390 confirmed cases as three vaccines are tested",
+      "headlineZh": "刚果（金）本迪布焦埃博拉疫情确诊超过13,390例，三款疫苗同步试验",
       "section": "Vaccines Against Tropical and Other Infectious Diseases",
       "type": "Outbreak",
-      "summary": "ECDC reported on 17 December that the DRC has recorded 13,392 confirmed cases and 6,710 deaths as of 16 December, with Ituri the worst-hit province (8,647 cases) and eight provinces affected. The Tumaini Phase 2/3 platform trial in Bunia now evaluates Oxford's ChAdOx1 BDBV, Moderna's mRNA-1469 and the licensed Ervebo; no Bundibugyo-specific vaccine is approved. An IRC survey released on 16 December found nearly 45% of households in Beni delayed or avoided care out of fear of Ebola.",
-      "summaryZh": "ECDC于12月17日报告，截至12月16日刚果（金）累计确诊13,392例、死亡6,710例，伊图里省受影响最重（8,647例），共波及8个省。布尼亚的Tumaini 2/3期平台试验目前同时评估牛津ChAdOx1 BDBV、Moderna mRNA-1469和已获批的Ervebo，目前尚无针对本迪布焦病毒的获批疫苗。国际救援委员会12月16日发布的调查显示，贝尼近45%的家庭因恐惧埃博拉而推迟或回避就医。",
+      "summary": "ECDC reported on 17 December that the DRC had recorded 13,392 confirmed cases and 6,710 deaths as of 16 December, up 435 cases in a week, across eight provinces, with Ituri hardest hit (8,647 cases). The Tumaini ring-vaccination trial now tests Ervebo, ChAdOx1 BDBV and Moderna's mRNA-1469 (first doses on 7 December), and no Bundibugyo-specific vaccine is approved.",
+      "summaryZh": "ECDC于12月17日报告，截至12月16日刚果（金）累计确诊13,392例、死亡6,710例，一周新增435例，波及8个省，伊图里省最重（8,647例）。Tumaini环形接种试验目前同时评估Ervebo、ChAdOx1 BDBV和Moderna的mRNA-1469（12月7日首次接种），目前尚无获批的本迪布焦病毒特异性疫苗。",
       "source": "ECDC",
       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
     },
     {
-      "rank": 2,
-      "headline": "US measles cases jump 17.7% in one week to 9,210, with 22 deaths in 2026",
-      "headlineZh": "美国麻疹病例一周激增17.7%至9,210例，2026年已有22人死亡",
+      "rank": 3,
+      "headline": "US measles cases jump 17.7% in a week to 9,210 as CDC drafts an elimination plan",
+      "headlineZh": "美国麻疹病例一周增长17.7%至9,210例，CDC起草消除行动计划",
       "section": "Epidemiology and Vaccination",
       "type": "Outbreak",
-      "summary": "CDC data updated on 18 December show 9,210 confirmed measles cases as of 17 December, up 1,382 from 7,828 a week earlier, with 930 hospitalisations and 22 deaths. About 96% of cases (8,868) are outbreak-associated across 44 new outbreaks this year; Ohio reported its first measles death in decades, an unvaccinated 17-year-old. The US lost its measles elimination status in November.",
-      "summaryZh": "CDC于12月18日更新的数据显示，截至12月17日美国确诊麻疹9,210例，较前一周的7,828例增加1,382例，住院930例，死亡22例。约96%的病例（8,868例）与今年新发的44起暴发相关；俄亥俄州报告数十年来首例麻疹死亡，为一名未接种疫苗的17岁青少年。美国已于11月失去麻疹消除状态。",
+      "summary": "CDC counted 9,210 confirmed cases as of 17 December, up 1,382 in a week, with 930 hospitalizations and 22 deaths this year, including an infant in Indiana infected before birth and an unvaccinated 17-year-old in Ohio. STAT reported that a draft CDC plan to regain elimination status, shared on 16 December, centers on wastewater surveillance, mapping \"vaccination deserts\" and adding vaccine providers.",
+      "summaryZh": "CDC数据显示，截至12月17日美国确诊9,210例，一周新增1,382例，住院930例，今年死亡22例，其中包括印第安纳州一名出生前即受感染的婴儿和俄亥俄州一名未接种疫苗的17岁青少年。据STAT报道，CDC于12月16日分发的恢复消除状态计划草案侧重污水监测、绘制“疫苗接种荒漠”地图并扩充疫苗接种服务提供者。",
       "source": "Contagion Live",
       "url": "https://www.contagionlive.com/view/measles-update-december-18-2026"
     },
     {
-      "rank": 3,
-      "headline": "Moderna and Merck's personalized mRNA cancer vaccine meets interim goal in bladder cancer trial",
-      "headlineZh": "Moderna与默沙东个体化mRNA癌症疫苗在膀胱癌试验中达到中期目标",
-      "section": "Vaccination Against Cancer and Chronic Diseases",
-      "type": "Clinical trial",
-      "summary": "On 17 December the companies said intismeran autogene plus Keytruda met a prespecified interim disease-free survival threshold for program expansion in the 210-patient Phase 2 INTerpath-005 cohort of muscle-invasive bladder cancer after surgery. No hazard ratio or efficacy figures were released, and safety was consistent with earlier studies. The same vaccine cut melanoma recurrence or death by 42% in a Phase 3 trial earlier this year; Moderna shares rose more than 30%.",
-      "summaryZh": "两家公司于12月17日宣布，intismeran autogene联合Keytruda在INTerpath-005研究的210例术后肌层浸润性膀胱癌2期队列中，无病生存期达到预设的项目扩展中期阈值。目前未公布风险比或疗效数据，安全性与既往研究一致。该疫苗今年早些时候在3期试验中使黑色素瘤复发或死亡风险降低42%；Moderna股价上涨逾30%。",
-      "source": "Medical Daily",
-      "url": "https://www.medicaldaily.com/personalized-mrna-vaccine-bladder-cancer-trial-482499"
-    },
-    {
       "rank": 4,
-      "headline": "Revamped US vaccine injury commission elects vaccine-critical chair and vice-chair",
-      "headlineZh": "改组后的美国疫苗伤害委员会选出质疑疫苗的正副主席",
+      "headline": "Japan pledges up to ¥41.08 billion (about US$260 million) to CEPI",
+      "headlineZh": "日本向CEPI认捐最高410.8亿日元（约2.6亿美元）",
       "section": "Vaccines and Public Health",
-      "type": "Policy",
-      "summary": "At its first meeting in almost a year on 17 December, the Advisory Commission on Childhood Vaccines elected Theresa Wrangham of the National Vaccine Information Center as chair and pediatrician Lawrence Palevsky as vice-chair. The commission advises HHS on the Vaccine Injury Compensation Program and must be consulted before injuries are added to or removed from the Vaccine Injury Table. Meanwhile ACIP has not met at all in 2026 because of litigation over its membership.",
-      "summaryZh": "儿童疫苗咨询委员会（ACCV）于12月17日召开近一年来首次会议，选举全国疫苗信息中心的Theresa Wrangham为主席、儿科医生Lawrence Palevsky为副主席。该委员会就国家疫苗伤害补偿计划向HHS提供建议，增删疫苗伤害表中的伤害类型前须征求其意见。与此同时，ACIP因成员任命诉讼在2026年全年未召开会议。",
-      "source": "CIDRAP",
-      "url": "https://www.cidrap.umn.edu/childhood-vaccines/vaccine-committee-remade-rfk-jr-elects-leaders-who-have-made-false-claims-about"
+      "type": "Funding",
+      "summary": "Health Minister Kenichiro Ueno announced the pledge for CEPI 3.0, the 2027 to 2031 strategy to reduce the likelihood, impact and cost of epidemics and pandemics, at the Universal Health Coverage High-Level Forum in Tokyo, as reported on 15 December. Japan has been a CEPI founding member since 2017.",
+      "summaryZh": "日本厚生劳动大臣上野贤一郎在东京举行的全民健康覆盖高级别论坛上宣布这笔认捐，用于支持CEPI 2027至2031年战略“CEPI 3.0”，以降低流行病和大流行发生的可能性、影响和成本，相关报道发布于12月15日。日本自2017年起即为CEPI创始成员。",
+      "source": "BioSpectrum Asia",
+      "url": "https://biospectrumasia.com/news/30/28802/japan-commits-260-m-to-cepi-for-strengthening-global-protection-against-future-pandemics.html"
     },
     {
       "rank": 5,
       "headline": "Russia adds HPV vaccination to its national immunization calendar from July 2027",
-      "headlineZh": "俄罗斯将HPV疫苗纳入国家免疫规划，2027年7月起实施",
+      "headlineZh": "俄罗斯将HPV疫苗接种纳入国家免疫规划，2027年7月起实施",
       "section": "Human Papillomavirus Vaccines",
       "type": "Policy",
-      "summary": "The State Duma passed the law in second and third readings on 15 December, adding HPV vaccination to the National Calendar of Preventive Vaccinations from 1 July 2027, free of charge and voluntary. The program is expected to use the domestic vaccine Cegardex from Nanolek and Combiotech, approved for ages 9 to 17 in January 2026. Meningococcal (2027), rotavirus (2029) and varicella (2031) vaccines are planned to follow.",
-      "summaryZh": "俄罗斯国家杜马于12月15日以二读和三读通过该法律，自2027年7月1日起将HPV疫苗纳入国家预防接种日历，免费且自愿接种。项目预计采用Nanolek与Combiotech联合研发的国产疫苗Cegardex，该疫苗于2026年1月获准用于9至17岁人群。脑膜炎球菌（2027年）、轮状病毒（2029年）和水痘（2031年）疫苗计划随后纳入。",
+      "summary": "The State Duma passed the law in second and third readings on 15 December, adding HPV vaccination to the National Calendar of Preventive Vaccinations from 1 July 2027. Vaccination with a domestically produced vaccine will be voluntary, with 11 to 12 years as the recommended age.",
+      "summaryZh": "俄罗斯国家杜马于12月15日二读和三读通过法律，自2027年7月1日起将HPV疫苗接种纳入国家预防接种日历。接种将使用国产疫苗并遵循自愿原则，推荐接种年龄为11至12岁。",
       "source": "Parlamentskaya Gazeta",
       "url": "https://www.pnp.ru/social/vakcinaciyu-ot-vpch-vnesut-v-nacionalnyy-kalendar-privivok.html"
     },
     {
       "rank": 6,
-      "headline": "GAO report highlights rising chronic hepatitis B and falling birth-dose coverage in the US",
-      "headlineZh": "美国GAO报告指出慢性乙肝上升、新生儿首针接种率下降",
-      "section": "Hepatitis Virus Vaccines",
-      "type": "Research",
-      "summary": "The GAO report (GAO-27-109044) found acute hepatitis B at 0.7 per 100,000 in 2023, seven times the HHS goal, and chronic infections at 5.2 per 100,000 and rising since 2023. Birth-dose coverage in 30 health systems fell from 76% in 2018 to 66% in the first half of 2026, while a dose within 12 hours of birth is up to 75% effective at preventing transmission. The report comes after CDC narrowed its universal birth-dose recommendation in December 2025, a change a court stayed in March 2026.",
-      "summaryZh": "GAO报告（GAO-27-109044）显示，2023年急性乙肝发病率为每10万人0.7例，是HHS目标的7倍；慢性感染为每10万人5.2例，且自2023年起持续上升。30个医疗系统的新生儿首针接种率从2018年的76%降至2026年上半年的66%，而出生后12小时内接种可预防高达75%的传播。此前CDC于2025年12月收窄了普遍首针接种建议，该变更已于2026年3月被法院暂缓执行。",
+      "headline": "Revamped US vaccine injury commission elects vaccine-critical leaders",
+      "headlineZh": "改组后的美国儿童疫苗伤害咨询委员会选出质疑疫苗的领导层",
+      "section": "Vaccines and Public Health",
+      "type": "Policy",
+      "summary": "Meeting for the first time in almost a year on 17 December, the Advisory Commission on Childhood Vaccines, which advises HHS on the Vaccine Injury Compensation Program, elected Theresa Wrangham of the National Vaccine Information Center as chair and pediatrician Lawrence Palevsky as vice-chair. Legal experts questioned its quorum, and CDC data presented to it put 2025-26 kindergarten MMR coverage at 92.4%.",
+      "summaryZh": "负责就疫苗伤害补偿计划向HHS提供建议的儿童疫苗咨询委员会（ACCV）于12月17日召开近一年来首次会议，选举美国国家疫苗信息中心的Theresa Wrangham为主席、儿科医生Lawrence Palevsky为副主席。法律专家质疑会议是否达到法定人数，会上CDC数据显示2025-26学年幼儿园MMR接种率为92.4%。",
       "source": "CIDRAP",
-      "url": "https://cidrap.umn.edu/childhood-vaccines/gao-highlights-data-supporting-hepatitis-b-vaccine-birth-dose"
+      "url": "https://www.cidrap.umn.edu/public-health/vaccine-committee-remade-rfk-jr-elects-leaders-who-have-made-false-claims-about"
     },
     {
       "rank": 7,
-      "headline": "Hipra's protein-based COVID-19 vaccine Bimervax gains WHO prequalification",
-      "headlineZh": "Hipra重组蛋白新冠疫苗Bimervax通过WHO预认证",
-      "section": "COVID-19 Vaccines and Vaccination",
-      "type": "Regulatory",
-      "summary": "WHO now lists Bimervax, Hipra's adjuvanted recombinant protein COVID-19 vaccine, as prequalified, as reported on 14 December. Prequalification is the gateway for procurement by UNICEF, Gavi and other UN agencies, opening low- and middle-income markets beyond the EU and UK, where the vaccine is already authorised. It adds a non-mRNA option to the prequalified COVID-19 portfolio.",
-      "summaryZh": "据12月14日报道，WHO已将Hipra的佐剂重组蛋白新冠疫苗Bimervax列入预认证名单。预认证是UNICEF、Gavi等联合国机构采购的前提，使该疫苗得以进入欧盟和英国以外的中低收入国家市场，此前该疫苗已在欧盟和英国获批。此举为预认证新冠疫苗增添了一个非mRNA选项。",
-      "source": "WHO Prequalification",
-      "url": "https://extranet.who.int/prequal/vaccines/p/bimervax"
+      "headline": "HHS appears to be building a records-based national vaccine safety surveillance system",
+      "headlineZh": "HHS疑似正在构建基于医疗记录的全国疫苗安全监测系统",
+      "section": "Vaccine Advancement, Efficacy and Safety",
+      "type": "Policy",
+      "summary": "A KFF Health News investigation on 15 December reports that HHS is combining an expanded VAERS with real-time patient records, state health information exchanges and emergency departments, aided by new EHR fields for vaccine reactions and a November CMS rule that pays doctors to evaluate possible adverse events. Experts warn the system could overcount benign side effects and count the same report more than once.",
+      "summaryZh": "KFF Health News于12月15日发表的调查报道称，HHS正将扩展后的VAERS与实时患者记录、州级健康信息交换平台和急诊科数据相结合，并借助电子健康记录中新增的疫苗反应字段以及11月CMS向医生支付不良事件评估费用的新规。专家警告该系统可能高估轻微副作用并重复计数同一报告。",
+      "source": "KFF Health News",
+      "url": "https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/"
     },
     {
       "rank": 8,
-      "headline": "CSPC's mpox mRNA vaccine SYS6037 cleared for clinical trials in China after US IND",
-      "headlineZh": "石药集团猴痘mRNA疫苗SYS6037继美国之后获中国临床试验批准",
-      "section": "Nucleic Acid (DNA and mRNA) Vaccines",
-      "type": "Regulatory",
-      "summary": "CSPC announced that NMPA has approved clinical trials of SYS6037, a Class 1 preventive mRNA mpox vaccine co-developed with the Institute of Microbiology, Chinese Academy of Sciences. The FDA cleared its IND in August 2026, allowing parallel US and China programs. GeoVax separately received EU authorisation on 4 December for a pivotal Phase 3 trial of its MVA mpox and smallpox vaccine.",
-      "summaryZh": "石药集团宣布，NMPA已批准SYS6037开展临床试验，该疫苗为与中国科学院微生物研究所联合研发的1类预防用猴痘mRNA疫苗。FDA已于2026年8月批准其IND，使中美两地可并行开展临床项目。另外，GeoVax于12月4日获欧盟批准开展其MVA猴痘和天花疫苗的关键3期试验。",
-      "source": "Insight (flcube)",
-      "url": "https://flcube.com/cspcs-sys6037-mpox-mrna-vaccine-wins-china-nmpa-clinical-trial-approval-doubling-down-on-dual-us-china-regulatory-path/"
+      "headline": "GAO report highlights rising chronic hepatitis B and falling US birth-dose coverage",
+      "headlineZh": "GAO报告显示美国慢性乙肝上升、出生剂量接种率下降",
+      "section": "Hepatitis Virus Vaccines",
+      "type": "Policy",
+      "summary": "GAO found acute hepatitis B at 0.7 per 100,000 in 2023, seven times the HHS goal, and newly reported chronic infections up to 5.2 per 100,000. Birth-dose coverage across 30 large health systems fell from 76% in 2018 to 66% in the first half of 2026; CDC narrowed its universal birth-dose recommendation in December 2025, a change a federal court stayed in March 2026.",
+      "summaryZh": "GAO发现，2023年美国急性乙肝发病率为每10万人0.7例，是HHS目标的7倍，新报告的慢性感染升至每10万人5.2例。30个大型医疗系统的出生剂量接种率从2018年的76%降至2026年上半年的66%；CDC于2025年12月收窄了普遍出生剂量接种建议，该变更已于2026年3月被联邦法院暂停。",
+      "source": "CIDRAP",
+      "url": "https://www.cidrap.umn.edu/childhood-vaccines/gao-highlights-data-supporting-hepatitis-b-vaccine-birth-dose"
     },
     {
       "rank": 9,
-      "headline": "AIM Vaccine wins NMPA trial approval for therapeutic mRNA vaccine against HPV16/18 tumours",
-      "headlineZh": "艾美疫苗HPV16/18相关肿瘤治疗性mRNA疫苗获NMPA临床试验批准",
+      "headline": "Scancell starts global Phase 3 trial of its DNA cancer vaccine in advanced melanoma",
+      "headlineZh": "Scancell启动DNA癌症疫苗晚期黑色素瘤全球3期试验",
       "section": "Vaccination Against Cancer and Chronic Diseases",
-      "type": "Regulatory",
-      "summary": "AIM Vaccine announced on 16 December that NMPA approved clinical trials of LVRNA018, its in-house bivalent therapeutic mRNA cancer vaccine for advanced solid tumours positive for HPV types 16 and/or 18. It is one of a growing number of Chinese mRNA candidates moving from prophylactic into therapeutic oncology indications.",
-      "summaryZh": "艾美疫苗于12月16日宣布，NMPA批准其自主研发的二价治疗性mRNA癌症疫苗LVRNA018开展临床试验，适应症为HPV16和/或18型阳性的晚期实体瘤。该产品是越来越多从预防用途拓展至肿瘤治疗领域的中国mRNA候选疫苗之一。",
-      "source": "Insight (flcube)",
-      "url": "https://flcube.com/aim-vaccine-secures-nmpa-clinical-trial-approval-for-lvrna018-bivalent-therapeutic-mrna-cancer-vaccine-targeting-hpv16-18-positive-advanced-solid-tumors/"
+      "type": "Clinical trial",
+      "summary": "Scancell said on 14 December it had dosed the first patient in SCOPE Plus, a double-blind Phase 3 trial of inzitagene plasmivec (iSCIB1+), a needle-free DNA ImmunoBody targeting gp100 and TRP-2, given with ipilimumab and nivolumab to about 550 patients. In Phase 2 the combination showed 71% progression-free and 87% overall survival at 24 months in the target HLA population.",
+      "summaryZh": "Scancell于12月14日宣布，SCOPE Plus双盲3期试验首例患者已给药，该试验在约550名患者中评估无针注射DNA ImmunoBody疫苗inzitagene plasmivec（iSCIB1+，靶向gp100和TRP-2）联合伊匹木单抗和纳武利尤单抗。2期试验中，目标HLA人群24个月无进展生存率为71%，总生存率为87%。",
+      "source": "Scancell (BioSpace)",
+      "url": "https://www.biospace.com/press-releases/scancell-announces-first-patient-dosed-for-global-phase-3-trial-of-lead-cancer-vaccine-inzitagene-plasmivec-in-advanced-melanoma"
     },
     {
       "rank": 10,
-      "headline": "Vaxart licenses oral norovirus vaccine to Medigen for Asia in deal worth up to about $100 million",
-      "headlineZh": "Vaxart将口服诺如病毒疫苗亚洲权益授权Medigen，交易总额最高约1亿美元",
-      "section": "Vaccine Design, Development, and Delivery",
-      "type": "Industry",
-      "summary": "Under a 15 December agreement, Medigen Vaccine Biologics gains exclusive rights to Vaxart's oral norovirus vaccine candidates (GI.1, GII.4 and GII.17 antigens) in Taiwan, South Korea, Hong Kong, Macau and 11 Southeast Asian countries. Vaxart receives a $2 million equity investment, up to about $100 million in milestones and tiered royalties, with no cash upfront and no obligation on Medigen to fund Phase 3 without a further agreement.",
-      "summaryZh": "根据12月15日签署的协议，Medigen获得Vaxart口服诺如病毒候选疫苗（含GI.1、GII.4和GII.17抗原）在台湾、韩国、香港、澳门及11个东南亚国家的独家权益。Vaxart获得200万美元股权投资、最高约1亿美元的里程碑付款及阶梯式销售提成，无现金首付款，且Medigen在未另签协议前无义务资助3期试验。",
-      "source": "SEC (Vaxart 8-K)",
-      "url": "https://www.sec.gov/Archives/edgar/data/72444/000143774926039961/vxrt20261214_8k.htm"
+      "headline": "Apollo's pan-rhinovirus vaccine induces broad immune responses in older adults in Phase 1",
+      "headlineZh": "Apollo泛鼻病毒疫苗1期试验在老年人中诱导广谱免疫应答",
+      "section": "Vaccines, Clinical Advancement, and Associated Immunology",
+      "type": "Clinical trial",
+      "summary": "Apollo Therapeutics reported on 14 December that APL-10456, an adjuvanted recombinant protein vaccine, produced 100% seroconversion and Th1-polarized T-cell responses against rhinovirus species A, B and C in a 120-participant cohort aged 55 and over, and was well tolerated. A placebo-controlled Phase 2 trial in people with COPD is being planned.",
+      "summaryZh": "Apollo Therapeutics于12月14日公布，佐剂重组蛋白疫苗APL-10456在由120名55岁及以上成人组成的队列中实现100%血清转化，并诱导针对鼻病毒A、B、C三个种的Th1型T细胞应答，耐受性良好。公司正在计划在慢阻肺患者中开展安慰剂对照2期试验。",
+      "source": "Apollo Therapeutics (BioSpace)",
+      "url": "https://www.biospace.com/press-releases/apollo-therapeutics-announces-positive-phase-1-immunogenicity-data-for-apl-10456-the-first-pan-rhinovirus-vaccine-for-the-prevention-of-copd-exacerbations"
     },
     {
       "rank": 11,
-      "headline": "Multinational study links COVID-19 vaccination to fewer cardiovascular complications and long COVID symptoms",
-      "headlineZh": "多国研究显示新冠疫苗接种与心血管并发症及长新冠症状减少相关",
-      "section": "COVID-19 Vaccines and Vaccination",
-      "type": "Research",
-      "summary": "A study of 2,535 hospitalised COVID-19 patients published in Global Heart, reported on 14 December, found 66.9% had at least one vaccine dose before admission. Vaccinated patients reported less breathlessness (9.4% vs 13.3%), palpitations (6.4% vs 12.8%) and anxiety (15.9% vs 22.9%), consistent with a dose-response effect.",
-      "summaryZh": "12月14日报道的一项发表于Global Heart的研究纳入2,535名新冠住院患者，其中66.9%入院前至少接种过一剂疫苗。接种者报告的气短（9.4%对13.3%）、心悸（6.4%对12.8%）和焦虑（15.9%对22.9%）均更少，结果支持剂量反应关系。",
-      "source": "CIDRAP",
-      "url": "https://www.cidrap.umn.edu/covid-19/covid-vaccine-protects-against-new-heart-related-conditions-lingering-symptoms-study-finds"
+      "headline": "AIM Vaccine cleared by NMPA to trial a therapeutic mRNA vaccine for HPV16/18-positive cancers",
+      "headlineZh": "艾美疫苗HPV16/18阳性肿瘤治疗性mRNA疫苗获NMPA临床试验批准",
+      "section": "Human Papillomavirus Vaccines",
+      "type": "Regulatory",
+      "summary": "China's NMPA approved clinical trials on 15 December for LVRNA018, AIM Vaccine's in-house bivalent therapeutic mRNA vaccine for advanced HPV16- and/or HPV18-positive solid tumors, including cervical, anal and oropharyngeal cancers. It is designed to induce HPV-specific cytotoxic T cells; trial design and human data have not been disclosed.",
+      "summaryZh": "中国国家药监局于12月15日批准艾美疫苗自主研发的二价治疗性mRNA疫苗LVRNA018开展临床试验，适应症为HPV16和/或HPV18阳性的晚期实体瘤，包括宫颈癌、肛门癌和口咽癌等。该疫苗旨在诱导HPV特异性细胞毒性T细胞应答，试验设计和人体数据尚未披露。",
+      "source": "Fineline Cube",
+      "url": "https://flcube.com/aim-vaccine-secures-nmpa-clinical-trial-approval-for-lvrna018-bivalent-therapeutic-mrna-cancer-vaccine-targeting-hpv16-18-positive-advanced-solid-tumors/"
     },
     {
       "rank": 12,
-      "headline": "Survey in Vaccine finds COVID-19 vaccine mandates disrupted about 10% of US workers' careers",
-      "headlineZh": "Vaccine期刊调查：新冠疫苗强制令影响约10%美国雇员的职业",
-      "section": "Vaccines and Public Health",
+      "headline": "Vaxart licenses its oral norovirus vaccine to Medigen for Asia in a deal worth up to about US$100 million",
+      "headlineZh": "Vaxart将口服诺如病毒疫苗亚洲权益授权给高端疫苗，交易总额最高约1亿美元",
+      "section": "Vaccines Against Tropical and Other Infectious Diseases",
+      "type": "Industry",
+      "summary": "Under a 15 December agreement, Medigen Vaccine Biologics gains exclusive rights to Vaxart's oral norovirus candidates (GI.1, GII.4 and GII.17 antigens) in Taiwan, South Korea, Hong Kong, Macau and 11 Southeast Asian countries. Vaxart receives a US$2 million equity investment instead of an upfront fee, plus milestones and tiered royalties, but Medigen need not fund Phase 3 without a further agreement.",
+      "summaryZh": "根据12月15日签署的协议，高端疫苗获得Vaxart口服诺如病毒候选疫苗（含GI.1、GII.4和GII.17抗原）在中国台湾、韩国、中国香港、中国澳门及11个东南亚国家的独家权利。Vaxart以200万美元股权投资代替首付款，并可获得里程碑付款和阶梯式特许权使用费，但若无另行协议，高端疫苗无义务资助3期试验。",
+      "source": "SEC (Vaxart 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000072444/000143774926039961/vxrt20261214_8k.htm"
+    },
+    {
+      "rank": 13,
+      "headline": "COVID-19 vaccines returned up to US$809 per dollar in their first year, global analysis finds",
+      "headlineZh": "全球分析显示新冠疫苗首年每投入1美元回报最高达809美元",
+      "section": "COVID-19 Vaccines and Vaccination",
       "type": "Research",
-      "summary": "A paper published on 17 December in Vaccine reports that a small but notable share of US employees, about 10%, experienced a career disruption linked to employer COVID-19 vaccine mandates. It is one of few studies quantifying the employment effects of mandates, relevant to current debates on school and workplace requirements.",
-      "summaryZh": "12月17日发表于Vaccine期刊的论文显示，约10%的美国雇员因雇主新冠疫苗强制令而经历职业中断。这是少数量化强制令就业影响的研究之一，与当前关于学校和职场接种要求的讨论密切相关。",
-      "source": "KFF Health News",
-      "url": "https://kffhealthnews.org/morning-briefing/friday-december-18-2026/"
+      "summary": "A PLOS Medicine evaluation of 173 countries, publicized by NYU on 16 December, estimated that US$79.4 billion spent on COVID-19 vaccines from December 2020 to December 2021 yielded US$6.43 trillion to US$64.3 trillion in benefits, or US$59.70 to US$809 per dollar. Higher-income countries gained more, partly because low- and middle-income countries got vaccines later.",
+      "summaryZh": "NYU于12月16日发布的一项PLOS Medicine研究覆盖173个国家，模型估计2020年12月至2021年12月间投入新冠疫苗研发和接种的794亿美元带来6.43万亿至64.3万亿美元收益，即每1美元回报59.70至809美元。高收入国家获益更多，部分原因是中低收入国家获得疫苗较晚。",
+      "source": "ScienceDaily (NYU)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm"
     }
   ],
   "angles": [
     {
-      "title": "Vaccines against Bundibugyo and other non-Zaire ebolaviruses",
-      "rationale": "The largest Bundibugyo outbreak on record is driving a three-arm platform trial and emergency procurement, creating demand for papers on platform comparison, trial design in conflict zones and inclusion of pregnant women.",
-      "titleZh": "针对本迪布焦及其他非扎伊尔型埃博拉病毒的疫苗",
-      "rationaleZh": "有记录以来最大的本迪布焦疫情推动了三臂平台试验和紧急采购，平台比较、冲突地区试验设计及孕妇纳入等方向的论文需求随之增加。"
+      "title": "Personalized and off-the-shelf nucleic acid cancer vaccines combined with checkpoint inhibitors",
+      "rationale": "Interim bladder cancer data, a DNA vaccine entering Phase 3 in melanoma and a therapeutic HPV mRNA candidate show fast growth, with open questions on endpoints, tumor mutational burden and manufacturing.",
+      "titleZh": "个体化与通用型核酸癌症疫苗联合免疫检查点抑制剂",
+      "rationaleZh": "膀胱癌期中数据、进入3期的黑色素瘤DNA疫苗和治疗性HPV mRNA候选疫苗显示该领域快速发展，终点选择、肿瘤突变负荷和生产工艺等问题仍待解答。"
     },
     {
-      "title": "Personalized neoantigen mRNA cancer vaccines beyond melanoma",
-      "rationale": "Interim bladder cancer data and new Chinese therapeutic mRNA INDs signal expansion into new tumour types, with open questions on endpoints, manufacturing timelines and biomarkers.",
-      "titleZh": "黑色素瘤之外的个体化新抗原mRNA癌症疫苗",
-      "rationaleZh": "膀胱癌中期数据和中国新的治疗性mRNA临床批件表明该领域正拓展至更多瘤种，终点设计、生产周期和生物标志物等问题仍待研究。"
+      "title": "Vaccines against Bundibugyo and other non-Zaire filoviruses",
+      "rationale": "The largest Bundibugyo outbreak on record is testing viral vector, mRNA and cross-protective vaccines side by side in a ring-vaccination platform trial.",
+      "titleZh": "本迪布焦及其他非扎伊尔型丝状病毒疫苗",
+      "rationaleZh": "有记录以来规模最大的本迪布焦疫情正在环形接种平台试验中并行检验病毒载体、mRNA和交叉保护疫苗。"
     },
     {
-      "title": "Measles resurgence and the path back to elimination",
-      "rationale": "With US cases above 9,200 and elimination status lost, there is room for work on coverage gaps, outbreak response, early infant dosing and hesitancy interventions.",
-      "titleZh": "麻疹再度流行与重新实现消除的路径",
-      "rationaleZh": "美国病例已超过9,200例并失去消除状态，接种缺口、暴发应对、婴儿提前接种和犹豫干预等研究空间广阔。"
+      "title": "Measles resurgence and the road back to elimination",
+      "rationale": "With US cases above 9,200 and a draft CDC plan built on wastewater surveillance and mapping low-coverage areas, there is demand for work on immunity gaps, outbreak response and uptake.",
+      "titleZh": "麻疹卷土重来与重返消除之路",
+      "rationaleZh": "美国病例超过9,200例，CDC计划草案以污水监测和识别低覆盖地区为核心，免疫缺口、疫情应对和接种率提升研究需求迫切。"
     },
     {
-      "title": "Vaccine policy governance, injury compensation and public trust",
-      "rationale": "Changes at ACCV, the stalled ACIP and the GAO hepatitis B analysis make advisory processes and compensation systems a timely evidence topic.",
-      "titleZh": "疫苗政策治理、伤害补偿与公众信任",
-      "rationaleZh": "ACCV改组、ACIP停摆以及GAO乙肝分析，使咨询决策机制和补偿体系成为及时的循证研究议题。"
+      "title": "Vaccine safety surveillance, injury compensation and advisory governance",
+      "rationale": "A records-based US surveillance build-out and a reshaped injury commission call for rigorous methods work on signal detection, bias control and compensation design.",
+      "titleZh": "疫苗安全监测、伤害补偿与咨询机制治理",
+      "rationaleZh": "美国基于医疗记录的监测体系扩张和改组后的伤害咨询委员会，亟需关于信号检测、偏倚控制和补偿机制设计的严谨方法学研究。"
     },
     {
-      "title": "Introducing HPV vaccination into national programs",
-      "rationale": "Russia's new law and domestic vaccine rollout add to recent introductions, inviting studies on schedules, single-dose strategies, local manufacturing and uptake.",
-      "titleZh": "将HPV疫苗纳入国家免疫规划",
-      "rationaleZh": "俄罗斯新法及国产疫苗推广延续了近期的引入潮，可吸引关于接种程序、单剂策略、本地生产和接种率的研究。"
+      "title": "Vaccines for high-burden pathogens without licensed products: rhinovirus and norovirus",
+      "rationale": "A pan-rhinovirus Phase 1 readout and an oral norovirus licensing deal make a timely collection on antigen design, mucosal and oral delivery, and target groups such as people with COPD.",
+      "titleZh": "尚无获批疫苗的高负担病原体：鼻病毒与诺如病毒",
+      "rationaleZh": "泛鼻病毒1期数据和口服诺如病毒疫苗授权交易表明，围绕抗原设计、黏膜和口服递送以及慢阻肺患者等目标人群的专题正当其时。"
     }
   ],
-  "createdAt": "2026-12-19T01:51:18Z"
+  "createdAt": "2026-12-19T02:44:35Z"
 }
