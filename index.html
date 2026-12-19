@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaccine field radar</title>
+<meta name="claude:search" content="A weekly vaccine news radar page showing the latest digest of vaccine research, regulatory, public health and industry news, each item tagged with a journal section, plus Special Issue topic ideas. A radar chart plots the week's items by section; readers switch between English and Chinese, filter by section, search, copy the digest and browse past weeks. Also called a news digest, field scan or editorial briefing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1419);--ink:light-dark(#0f1e26,#e4edf0);--mut:light-dark(#4b5e67,#9db0b8);--line:light-dark(#dbe4e7,#1e3038);--soft:light-dark(#eef5f7,#102129);--band:light-dark(#0c3a4c,#072431);--bink:#e9f5f7;--ring:#6fd0de;--teal:light-dark(#2f8fa1,#6fd0de);--acc:#ff5b47;--acct:light-dark(#c3311e,#ff8c7a);--warm:light-dark(#fff1ed,#22130f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.1;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+button,select,input{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:600;line-height:1.3;padding:5px 11px;border-radius:999px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+<style>
+.top{background:var(--band);color:var(--bink)}
+.bar{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-bottom:clamp(22px,3vw,40px)}
+.bar h1{font-size:clamp(32px,4.6vw,52px)}
+.bar p{margin:4px 0 0;color:#b9d9e0}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;border:1px solid #3f7486;border-radius:999px;overflow:hidden}
+.seg button{background:none;border:0;color:var(--bink);min-height:44px;padding:0 16px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bink);color:#0c3a4c;font-weight:600}
+.top select{min-height:44px;border-radius:999px;border:1px solid #3f7486;background:#0a3040;color:var(--bink);padding:0 14px;max-width:100%}
+.hero{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center}}
+.when{margin:0 0 12px;color:#b9d9e0;font-size:15px}
+.lead .tag{background:#14546d;color:#d3f1f6}
+.ltype{margin-left:10px;font-size:14px;color:#b9d9e0}
+.lead h2{font-size:clamp(26px,3.2vw,40px);margin:14px 0}
+.lead p.sum{margin:0 0 12px;color:#d6eaee;max-width:62ch}
+.lead .src{margin:0;font-size:15px}
+.lead .src a{color:var(--ring)}
+.figs{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:24px;padding-top:18px;border-top:1px solid #2c5f71}
+.figs b{display:block;font:700 32px/1 Archivo,sans-serif;color:#fff}
+.figs span{color:#b9d9e0;font-size:14px}
+.note{margin:18px 0 0;padding:12px 16px;border-radius:12px;background:#0a3040;color:#d6eaee}
+.msg h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:12px}
+.msg p{margin:0 0 10px;color:#d6eaee;max-width:56ch}
+#radar{width:100%;display:block;overflow:visible}
+.sweep{animation:spin 7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.blip{cursor:pointer;outline:none}
+.blip .dot{transition:r .15s}
+.blip:focus-visible .hit,.blip.on .hit{stroke:#fff;stroke-width:2}
+</style>
+<div class="wrap">
+  <div class="bar">
+    <div><h1 data-zh="疫苗领域雷达">Vaccine field radar</h1><p data-zh="每周疫苗研发、监管、公共卫生与产业动态扫描">Weekly scan of vaccine research, regulation, public health and industry news</p></div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-zh" aria-pressed="false">中文</button></div>
+      <label class="vh" for="week">Week</label><select id="week" hidden></select>
+    </div>
+  </div>
+  <div class="hero">
+    <div class="lead" id="lead"><div class="msg"><p>Loading digests…</p></div></div>
+    <div><svg id="radar" role="img" aria-label="Radar of this week's news items by journal section"></svg></div>
+  </div>
+</div>
+</header>
+
+<main id="body" hidden>
+<section class="band angles">
+<style>
+.angles{background:var(--warm)}
+.angles h2{font-size:clamp(24px,3vw,34px);margin-bottom:8px}
+.angles .lede{margin:0 0 20px;color:var(--mut)}
+.alist{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));list-style:none;margin:0;padding:0}
+.alist li{background:var(--bg);border-radius:14px;padding:18px 20px}
+.alist h3{font-size:19px;margin-bottom:8px;color:var(--acct)}
+.alist p{margin:0;color:var(--mut)}
+</style>
+<div class="wrap">
+  <h2 data-zh="特刊选题方向">Special Issue angles</h2>
+  <p class="lede" data-zh="本周新闻提示的特刊选题">Topic ideas this week's news suggests for new Special Issues</p>
+  <ul class="alist" id="alist"></ul>
+</div>
+</section>
+
+<section class="band" id="news">
+<style>
+.nhead{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between;margin-bottom:16px}
+.nhead h2{font-size:clamp(24px,3vw,34px)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#q{min-height:44px;border:1px solid var(--line);border-radius:999px;padding:0 16px;background:var(--bg);color:var(--ink);width:min(100%,260px)}
+.btn{min-height:44px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);padding:0 18px;font-weight:600;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chips button{min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--band);border-color:var(--band);color:var(--bink)}
+.chips em{font-style:normal;opacity:.7;margin-left:6px}
+#list{list-style:none;margin:0;padding:0}
+.item{display:grid;gap:8px 28px;grid-template-columns:minmax(0,1fr);padding:22px 12px;margin:0 -12px;border-top:1px solid var(--line);border-radius:10px;transition:background .4s}
+@media(min-width:860px){.item{grid-template-columns:minmax(0,15rem) minmax(0,1fr)}}
+.meta{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.item .tag{background:var(--soft);color:var(--ink)}
+.type{font-size:13px;color:var(--mut);padding-left:2px}
+.item h3{font-size:20px;margin-bottom:6px}
+.item p{margin:0;max-width:70ch}
+.item .src{color:var(--mut);font-size:14px;margin-top:8px}
+.item .src a{color:var(--teal)}
+.item.flash{background:var(--soft)}
+.empty{color:var(--mut);padding:22px 0;border-top:1px solid var(--line)}
+</style>
+<div class="wrap">
+  <div class="nhead">
+    <h2 data-zh="本周其他新闻">More this week</h2>
+    <div class="tools">
+      <label class="vh" for="q">Search this week</label>
+      <input id="q" type="search" placeholder="Search this week" data-zh-ph="搜索本周新闻">
+      <button class="btn" id="copy" data-zh="复制本周摘要">Copy digest</button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by section"></div>
+  <ul id="list"></ul>
+</div>
+</section>
+
+<section class="band heat">
+<style>
+.heat{background:var(--soft)}
+.hgrid{display:grid;gap:clamp(28px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hgrid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.heat h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:8px}
+.heat .lede{margin:0 0 18px;color:var(--mut)}
+.row{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr) auto;gap:12px;align-items:center;padding:5px 0;font-size:15px}
+.track{height:12px;background:var(--line);border-radius:6px;position:relative;overflow:hidden}
+.track i,.track b{position:absolute;top:0;bottom:0;left:0;border-radius:6px}
+.track i{background:var(--teal)}
+.track b{background:var(--acc)}
+.num{font-size:14px;color:var(--mut);white-space:nowrap}
+.num b{color:var(--acct)}
+#arch{list-style:none;margin:0;padding:0}
+#arch button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:12px 0;color:var(--ink);cursor:pointer;min-height:44px}
+#arch button[aria-current=true] strong{color:var(--acct)}
+#arch strong{display:block;font-weight:600}
+#arch span{display:block;color:var(--mut);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style>
+<div class="wrap hgrid">
+  <div>
+    <h2 data-zh="各栏目热度">Section heat</h2>
+    <p class="lede" id="hlede"></p>
+    <div id="rows"></div>
+  </div>
+  <div>
+    <h2 data-zh="往期摘要">Past digests</h2>
+    <p class="lede" data-zh="选择一周查看当期摘要">Pick a week to open its digest</p>
+    <ul id="arch"></ul>
+  </div>
+</div>
+</section>
+</main>
+
+<footer class="band foot">
+<style>
+.foot{padding-block:24px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+.foot p{margin:0;max-width:80ch}
+</style>
+<div class="wrap"><p data-zh="每次雷达定时任务运行后自动更新。内容来自网络来源，引用前请核对原文链接。">Updated automatically after each run of the radar scheduled task. Items come from web sources; check each link before citing it.</p></div>
+</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe = u => /^https:\/\//i.test(String(u || '')) ? String(u) : '';
+const NOFIT = 'No clear equivalent';
+const SHORT = {
+  'COVID-19 Vaccines and Vaccination':'COVID-19',
+  'Epidemiology and Vaccination':'Epidemiology',
+  'Hepatitis Virus Vaccines':'Hepatitis',
+  'HIV Vaccines':'HIV',
+  'Human Papillomavirus Vaccines':'HPV',
+  'Influenza Virus Vaccines':'Influenza',
+  'Nucleic Acid (DNA and mRNA) Vaccines':'DNA & mRNA',
+  'Pathogens-Host Immune Boundaries':'Host immunity',
+  'Vaccination Against Cancer and Chronic Diseases':'Cancer & chronic',
+  'Vaccine Advancement, Efficacy and Safety':'Efficacy & safety',
+  'Vaccine Design, Development, and Delivery':'Design & delivery',
+  'Vaccines Against Tropical and Other Infectious Diseases':'Tropical & other',
+  'Vaccines and Public Health':'Public health',
+  'Vaccines, Clinical Advancement, and Associated Immunology':'Clinical & immunology',
+  'Veterinary Vaccines':'Veterinary',
+  'No clear equivalent':'No clear fit'
+};
+const short = s => SHORT[s] || (s.length > 20 ? s.slice(0, 19) + '…' : s);
+const L = {
+  items:['items','条新闻'], sections:['sections','个栏目'], angles:['SI angles','个特刊方向'],
+  all:['All','全部'], top:['Top story','头条'], upd:['updated','更新于'],
+  none:['No items match.','没有符合条件的新闻。'], copied:['Copied','已复制'], fail:['Copy failed, try again','复制失败，请重试'],
+  week:['Week of','周报'], src:['Source','来源'],
+  heat:['How often each section came up across the {n} saved weeks. The coral part is the week on screen.','各栏目在已保存的 {n} 周中出现的次数，珊瑚色部分为当前所看的这一周。'],
+  of:['of','/'],
+  loading:['Loading digests…','正在加载摘要…'],
+  emptyH:['No digest yet','暂无摘要'],
+  emptyP:['A new digest is added here automatically every Monday after the radar runs (10:00 Singapore time). The first one will appear after the next run.','每周一雷达运行后（新加坡时间10:00），新一期摘要会自动添加到这里。下一次运行后将显示第一期。'],
+  errH:['Couldn\u2019t load the digests','无法加载摘要'],
+  errP:['Reload the page to try again.','请刷新页面重试。'],
+  quiet:['Quiet week','本周较平静']
+};
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+let lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+try { const s = localStorage.getItem('vfr-lang'); if (s === 'zh' || s === 'en') lang = s; } catch (e) {}
+let docs = [], cur = null, sec = '', q = '', state = 'loading';
+const t = k => L[k][lang === 'zh' ? 1 : 0];
+const T = (o, k) => String((lang === 'zh' && o[k + 'Zh']) ? o[k + 'Zh'] : (o[k] || ''));
+const parts = d => { const m = String(d || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? [+m[1], +m[2], +m[3]] : null; };
+const fmt = d => { const p = parts(d); if (!p) return ''; return lang === 'zh' ? `${p[0]}年${p[1]}月${p[2]}日` : `${p[2]} ${MON[p[1]-1]} ${p[0]}`; };
+const range = d => {
+  const a = parts(d.periodStart), b = parts(d.periodEnd || d.date || d.id);
+  if (!b) return '';
+  if (!a) return `${t('week')} ${fmt(d.periodEnd || d.date || d.id)}`;
+  if (lang === 'zh') return `${fmt(d.periodStart)}至${a[0]===b[0]?'':b[0]+'年'}${a[0]===b[0]&&a[1]===b[1]?'':b[1]+'月'}${b[2]}日`;
+  const left = a[0] === b[0] ? (a[1] === b[1] ? `${a[2]}` : `${a[2]} ${MON[a[1]-1]}`) : fmt(d.periodStart);
+  return `${left} to ${fmt(d.periodEnd || d.date || d.id)}`;
+};
+const stripLink = s => s.replace(/\s*\[[^\]]+\]\((https?:[^)]+)\)\s*$/, '');
+const secOf = it => String(it.section || NOFIT);
+const itemsOf = d => (Array.isArray(d.items) ? d.items : []).filter(x => x && x.headline)
+  .map((x, i) => ({ ...x, _r: Number.isFinite(+x.rank) ? +x.rank : i + 1 }))
+  .sort((a, b) => a._r - b._r).map((x, i) => ({ ...x, _i: i }));
+const srcLink = it => {
+  const u = safe(it.url), name = esc(it.source || t('src'));
+  return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${name}</a>` : name;
+};
+
+function applyLang() {
+  document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+  for (const el of document.querySelectorAll('[data-zh]')) {
+    if (el.dataset.en == null) el.dataset.en = el.textContent;
+    el.textContent = lang === 'zh' ? el.dataset.zh : el.dataset.en;
+  }
+  const qi = $('q');
+  if (qi.dataset.en == null) qi.dataset.en = qi.placeholder;
+  qi.placeholder = lang === 'zh' ? qi.dataset.zhPh : qi.dataset.en;
+  $('l-en').setAttribute('aria-pressed', lang === 'en');
+  $('l-zh').setAttribute('aria-pressed', lang === 'zh');
+}
+
+function pick() {
+  const m = location.hash.match(/^#w-(\d{4}-\d{2}-\d{2})$/);
+  cur = (m && docs.find(d => d.id === m[1])) || docs[0] || null;
+}
+
+function renderLead() {
+  const el = $('lead');
+  if (state !== 'ok' || !cur) {
+    const k = state === 'error' ? 'err' : state === 'empty' ? 'empty' : '';
+    el.innerHTML = k ? `<div class="msg"><h2>${esc(t(k + 'H'))}</h2><p>${esc(t(k + 'P'))}</p></div>` : `<div class="msg"><p>${esc(t('loading'))}</p></div>`;
+    return;
+  }
+  const its = itemsOf(cur), lead = its[0], secs = new Set(its.map(secOf));
+  const ang = Array.isArray(cur.angles) ? cur.angles.length : 0;
+  let upd = '';
+  if (cur.createdAt) { const dt = new Date(cur.createdAt); if (!isNaN(dt)) upd = ` · ${t('upd')} ${dt.toLocaleString(lang === 'zh' ? 'zh-CN' : [], { dateStyle: 'medium', timeStyle: 'short' })}`; }
+  const note = T(cur, 'note');
+  el.innerHTML = `<p class="when">${esc(range(cur))}${esc(upd)}</p>` +
+    (lead ? `<span class="tag">${esc(secOf(lead))}</span>${lead.type ? `<span class="ltype">${esc(lead.type)}</span>` : ''}<h2>${esc(T(lead, 'headline'))}</h2><p class="sum">${esc(stripLink(T(lead, 'summary')))}</p><p class="src">${srcLink(lead)}</p>` : `<h2>${esc(t('quiet'))}</h2>`) +
+    `<div class="figs"><div><b>${its.length}</b><span>${esc(t('items'))}</span></div><div><b>${secs.size}</b><span>${esc(t('sections'))}</span></div><div><b>${ang}</b><span>${esc(t('angles'))}</span></div></div>` +
+    (cur.quiet || note ? `<p class="note">${esc(note || t('quiet'))}</p>` : '');
+}
+
+function renderAngles() {
+  const a = cur && Array.isArray(cur.angles) ? cur.angles.filter(x => x && x.title) : [];
+  $('alist').innerHTML = a.map(x => `<li><h3>${esc(T(x, 'title'))}</h3><p>${esc(T(x, 'rationale'))}</p></li>`).join('');
+  $('alist').closest('section').hidden = !a.length;
+}
+
+function shown() {
+  const its = itemsOf(cur), needle = q.trim().toLowerCase();
+  if (!sec && !needle) return its.slice(1);
+  return its.filter(it => (!sec || secOf(it) === sec) &&
+    (!needle || [it.headline, it.headlineZh, it.summary, it.summaryZh, it.section, it.type, it.source].join(' ').toLowerCase().includes(needle)));
+}
+
+function renderList() {
+  const its = itemsOf(cur), counts = {};
+  its.forEach(it => { counts[secOf(it)] = (counts[secOf(it)] || 0) + 1; });
+  if (sec && !counts[sec]) sec = '';
+  const order = [...new Set(its.map(secOf))];
+  $('chips').innerHTML = `<button data-s="" aria-pressed="${!sec}">${esc(t('all'))}<em>${its.length}</em></button>` +
+    order.map(s => `<button data-s="${esc(s)}" title="${esc(s)}" aria-pressed="${sec === s}">${esc(short(s))}<em>${counts[s]}</em></button>`).join('');
+  const rows = shown();
+  $('list').innerHTML = rows.length ? rows.map(it => `<li class="item" id="it-${it._i}" data-i="${it._i}"><div class="meta"><span class="tag">${esc(secOf(it))}</span>${it.type ? `<span class="type">${esc(it.type)}</span>` : ''}</div><div><h3>${esc(T(it, 'headline'))}</h3><p>${esc(stripLink(T(it, 'summary')))}</p><p class="src">${srcLink(it)}</p></div></li>`).join('')
+    : `<li class="empty">${esc(t('none'))}</li>`;
+}
+
+function renderHeat() {
+  const tot = {}, now = {};
+  docs.forEach(d => itemsOf(d).forEach(it => { tot[secOf(it)] = (tot[secOf(it)] || 0) + 1; }));
+  if (cur) itemsOf(cur).forEach(it => { now[secOf(it)] = (now[secOf(it)] || 0) + 1; });
+  const keys = Object.keys(tot).sort((a, b) => tot[b] - tot[a] || a.localeCompare(b));
+  const max = Math.max(1, ...keys.map(k => tot[k]));
+  $('hlede').textContent = t('heat').replace('{n}', docs.length);
+  $('rows').innerHTML = keys.map(k => `<div class="row"><span title="${esc(k)}">${esc(short(k))}</span><div class="track"><i style="width:${(tot[k] / max * 100).toFixed(1)}%"></i><b style="width:${((now[k] || 0) / max * 100).toFixed(1)}%"></b></div><span class="num"><b>${now[k] || 0}</b> ${esc(t('of'))} ${tot[k]}</span></div>`).join('');
+  $('arch').innerHTML = docs.map(d => { const l = itemsOf(d)[0]; return `<li><button data-id="${esc(d.id)}" aria-current="${d === cur}"><strong>${esc(range(d))}</strong><span>${esc(l ? T(l, 'headline') : t('quiet'))}</span></button></li>`; }).join('');
+  const w = $('week');
+  w.innerHTML = docs.map(d => `<option value="${esc(d.id)}"${d === cur ? ' selected' : ''}>${esc(fmt(d.periodEnd || d.date || d.id))}</option>`).join('');
+  w.hidden = docs.length < 2;
+}
+
+const svg = $('radar');
+function drawRadar() {
+  const W = svg.clientWidth || 360;
+  const mx = W < 480 ? 80 : 104;
+  const R = Math.max(70, Math.min(215, (W - 2 * mx) / 2));
+  const H = Math.round(2 * R + 96), cx = W / 2, cy = H / 2;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('height', H);
+  const its = cur && state === 'ok' ? itemsOf(cur) : [];
+  const secs = [...new Set(its.map(secOf))], n = Math.max(1, secs.length), span = 2 * Math.PI / n, N = its.length;
+  let g = '';
+  for (let k = 1; k <= 4; k++) g += `<circle cx="${cx}" cy="${cy}" r="${(R * k / 4).toFixed(1)}" fill="none" stroke="var(--ring)" stroke-opacity="${k === 4 ? .6 : .22}"/>`;
+  if (secs.length > 1) secs.forEach((s, i) => { const a = -Math.PI / 2 + i * span; g += `<line x1="${cx}" y1="${cy}" x2="${(cx + R * Math.cos(a)).toFixed(1)}" y2="${(cy + R * Math.sin(a)).toFixed(1)}" stroke="var(--ring)" stroke-opacity=".22"/>`; });
+  const sw = 0.65;
+  g += `<g class="sweep" style="transform-origin:${cx}px ${cy}px"><path d="M${cx} ${cy}L${(cx - R * Math.sin(sw)).toFixed(1)} ${(cy - R * Math.cos(sw)).toFixed(1)}A${R} ${R} 0 0 1 ${cx} ${cy - R}Z" fill="var(--ring)" fill-opacity=".14"/><line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - R}" stroke="var(--ring)" stroke-opacity=".85" stroke-width="1.5"/></g>`;
+  g += `<circle cx="${cx}" cy="${cy}" r="3" fill="var(--ring)"/>`;
+  secs.forEach((s, i) => {
+    const a = -Math.PI / 2 + (i + .5) * span, c = Math.cos(a), sn = Math.sin(a);
+    const lab = short(s), lines = lab.includes(' & ') ? [lab.split(' & ')[0] + ' &', lab.split(' & ').slice(1).join(' & ')] : [lab];
+    const x = cx + (R + 12) * c, anchor = c > .3 ? 'start' : c < -.3 ? 'end' : 'middle';
+    let y = cy + (R + 14) * sn;
+    if (sn < -.3) y -= (lines.length - 1) * 16 + 2; else if (sn > .3) y += 12; else y += 5 - (lines.length - 1) * 8;
+    g += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${anchor}" fill="var(--bink)" font-size="13" font-weight="600">${lines.map((l, j) => `<tspan x="${x.toFixed(1)}" dy="${j ? 16 : 0}">${esc(l)}</tspan>`).join('')}<title>${esc(s)}</title></text>`;
+  });
+  its.forEach((it, i) => {
+    const si = secs.indexOf(secOf(it)), same = its.filter(x => secOf(x) === secs[si]), j = same.indexOf(it);
+    const a = -Math.PI / 2 + si * span + span * (j + 1) / (same.length + 1);
+    const rr = R * (0.16 + 0.76 * (N > 1 ? i / (N - 1) : 0));
+    const x = (cx + rr * Math.cos(a)).toFixed(1), y = (cy + rr * Math.sin(a)).toFixed(1), top = i < 3;
+    g += `<g class="blip" data-i="${i}" tabindex="0" role="button" aria-label="${esc(T(it, 'headline'))}"><title>${esc(T(it, 'headline'))}</title>` +
+      (top ? `<circle cx="${x}" cy="${y}" r="13" fill="none" stroke="var(--acc)" stroke-opacity=".45"/>` : '') +
+      `<circle class="hit" cx="${x}" cy="${y}" r="${top ? 9 : 7}" fill="${top ? 'var(--acc)' : 'var(--ring)'}" stroke="none"/><circle cx="${x}" cy="${y}" r="16" fill="transparent"/></g>`;
+  });
+  svg.innerHTML = g;
+}
+
+function goItem(i) {
+  if (i === 0) { $('lead').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+  let el = $('it-' + i);
+  if (!el) { sec = ''; q = ''; $('q').value = ''; renderList(); el = $('it-' + i); }
+  if (!el) return;
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  el.classList.add('flash');
+  setTimeout(() => el.classList.remove('flash'), 1600);
+}
+
+function asText(d) {
+  const its = itemsOf(d), a = Array.isArray(d.angles) ? d.angles : [];
+  let s = `${lang === 'zh' ? '疫苗领域雷达' : 'Vaccine field radar'} | ${range(d)}\n\n`;
+  its.forEach(it => { s += `${T(it, 'headline')}\n[Section: ${secOf(it)}]\n${stripLink(T(it, 'summary'))} ${it.source ? it.source + ': ' : ''}${safe(it.url)}\n\n`; });
+  if (a.length) s += `${lang === 'zh' ? '特刊选题方向' : 'Special Issue angles'}\n` + a.map(x => `- ${T(x, 'title')}: ${T(x, 'rationale')}`).join('\n') + '\n';
+  return s;
+}
+
+function render() {
+  pick();
+  applyLang();
+  renderLead();
+  $('body').hidden = !(state === 'ok' && cur);
+  if (state === 'ok' && cur) { renderAngles(); renderList(); renderHeat(); }
+  drawRadar();
+}
+
+const setLang = l => { lang = l; try { localStorage.setItem('vfr-lang', l); } catch (e) {} render(); };
+$('l-en').addEventListener('click', () => setLang('en'));
+$('l-zh').addEventListener('click', () => setLang('zh'));
+$('week').addEventListener('change', e => { location.hash = 'w-' + e.target.value; });
+$('arch').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) { location.hash = 'w-' + b.dataset.id; $('lead').scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
+$('chips').addEventListener('click', e => { const b = e.target.closest('button[data-s]'); if (b) { sec = b.dataset.s; renderList(); } });
+$('q').addEventListener('input', e => { q = e.target.value; renderList(); });
+$('copy').addEventListener('click', async () => {
+  const b = $('copy');
+  if (!cur) return;
+  try { await navigator.clipboard.writeText(asText(cur)); b.textContent = t('copied'); }
+  catch (e) { b.textContent = t('fail'); }
+  setTimeout(() => { b.textContent = lang === 'zh' ? b.dataset.zh : b.dataset.en; }, 1800);
+});
+svg.addEventListener('click', e => { const b = e.target.closest('.blip'); if (b) goItem(+b.dataset.i); });
+svg.addEventListener('keydown', e => { const b = e.target.closest('.blip'); if (b && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); goItem(+b.dataset.i); } });
+$('list').addEventListener('mouseover', e => { const li = e.target.closest('.item'); for (const b of svg.querySelectorAll('.blip')) b.classList.toggle('on', !!li && b.dataset.i === li.dataset.i); });
+$('list').addEventListener('mouseleave', () => { for (const b of svg.querySelectorAll('.blip.on')) b.classList.remove('on'); });
+addEventListener('hashchange', () => { sec = ''; q = ''; $('q').value = ''; render(); });
+addEventListener('claude:export', e => { if (cur) e.detail.setRows('#list', itemsOf(cur).map(it => ({ Headline: T(it, 'headline'), Section: secOf(it), Summary: stripLink(T(it, 'summary')), Source: it.source || '', Link: safe(it.url) }))); });
+const radarObs = new ResizeObserver(() => drawRadar());
+radarObs.observe(svg);
+
+render();
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const getJSON = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); };
+let timer = setTimeout(() => { if (state === 'loading') { state = 'error'; render(); } }, 10000);
+(async () => {
+  try {
+    const idx = await getJSON('data/index.json');
+    const weeks = (Array.isArray(idx && idx.weeks) ? idx.weeks : []).filter(w => DAY.test(String(w)));
+    const got = await Promise.all(weeks.map(w => getJSON(`data/${w}.json`).then(d => ({ ...d, id: w })).catch(() => null)));
+    docs = got.filter(d => d && Array.isArray(d.items)).sort((a, b) => b.id.localeCompare(a.id));
+    state = docs.length ? 'ok' : 'empty';
+  } catch (e) { state = 'error'; }
+  clearTimeout(timer);
+  render();
+})();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
