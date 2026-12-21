@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-21",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-21",
+  "quiet": false,
+  "note": "",
+  "noteZh": "",
+  "items": [
+    {
+      "rank": 1,
+      "headline": "Merck and Moderna's mRNA neoantigen vaccine clears interim bar in muscle-invasive bladder cancer",
+      "headlineZh": "默沙东与Moderna的mRNA新抗原疫苗在肌层浸润性膀胱癌中达到期中标准",
+      "section": "Vaccination Against Cancer and Chronic Diseases",
+      "type": "Clinical trial",
+      "summary": "On December 17, Merck and Moderna said intismeran autogene plus pembrolizumab met a prespecified interim disease-free survival threshold in the randomized adjuvant cohort of the phase 1/2 INTerpath-005 trial, which enrolled 210 patients with resected high-risk muscle-invasive urothelial carcinoma (1:1 versus placebo plus pembrolizumab). No hazard ratio was disclosed and the interim look was not designed for formal significance testing; safety was consistent with earlier studies. The program is expanding to a perioperative cohort with enfortumab vedotin, while the separate INTerpath-011 trial tests intismeran with BCG in non-muscle-invasive disease.",
+      "summaryZh": "默沙东和Moderna于12月17日宣布，在1/2期INTerpath-005试验的随机辅助治疗队列中，intismeran autogene联合帕博利珠单抗达到预设的无病生存期期中阈值，该队列纳入210例术后高危肌层浸润性尿路上皮癌患者，按1:1与安慰剂联合帕博利珠单抗对照。公司未披露风险比，此次期中分析并非为正式显著性检验而设计，安全性与既往研究一致。项目正扩展至联合维恩妥尤单抗（enfortumab vedotin）的围手术期队列，另一项INTerpath-011试验则在非肌层浸润性疾病中评估intismeran联合BCG。",
+      "source": "Urology Times",
+      "url": "https://www.urologytimes.com/view/intismeran-plus-pembrolizumab-meets-interim-efficacy-threshold-in-high-risk-muscle-invasive-urothelial-cancer"
+    },
+    {
+      "rank": 2,
+      "headline": "Bundibugyo Ebola outbreak passes 13,300 cases as WHO advisers weigh Ervebo cross-protection",
+      "headlineZh": "本迪布焦埃博拉疫情确诊超过13,300例，WHO专家评估Ervebo交叉保护",
+      "section": "Vaccines Against Tropical and Other Infectious Diseases",
+      "type": "Outbreak",
+      "summary": "WHO reported 13,346 confirmed cases and 6,678 deaths (case fatality ratio 50%) across eight DRC provinces as of December 14, as Director-General Tedros began his third visit on December 17 and urged truces of at least six months; 138 attacks on health care have been recorded since May 15. The Tumaini ring-vaccination trial had enrolled more than 530 people by December 9, and SAGE met on December 15 to review new evidence on whether Merck's Zaire Ebola vaccine Ervebo protects against Bundibugyo virus, for which no vaccine is licensed.",
+      "summaryZh": "WHO报告，截至12月14日刚果（金）8个省确诊13,346例、死亡6,678例（病死率50%），谭德塞总干事于12月17日开始第三次访问，呼吁实现至少六个月的停火；自5月15日以来已记录138起针对医疗卫生的袭击。截至12月9日，Tumaini环形接种试验已入组530余人，SAGE于12月15日开会审议默沙东扎伊尔型埃博拉疫苗Ervebo能否保护本迪布焦病毒的新证据，目前尚无获批的本迪布焦病毒疫苗。",
+      "source": "WHO",
+      "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+    },
+    {
+      "rank": 3,
+      "headline": "US measles cases reach 9,210 and deaths rise to 22",
+      "headlineZh": "美国麻疹确诊病例达9,210例，死亡增至22例",
+      "section": "Epidemiology and Vaccination",
+      "type": "Outbreak",
+      "summary": "CDC data as of December 17 show 9,210 confirmed cases in 47 jurisdictions, up 1,382 in a week, with 930 hospitalizations and 22 deaths, five more than a week earlier; 97% of cases were unvaccinated or of unknown status and 96% were outbreak-associated. Kindergarten MMR coverage was 92.4% in 2025-26, down from 95.2% in 2019-20, and the US lost its measles elimination status this year.",
+      "summaryZh": "CDC截至12月17日的数据显示，47个辖区确诊9,210例，一周新增1,382例，住院930例，死亡22例，比一周前增加5例；97%的病例未接种疫苗或接种状态不明，96%与暴发相关。2025-26学年幼儿园儿童MMR接种率为92.4%，低于2019-20学年的95.2%，美国已于今年失去麻疹消除状态。",
+      "source": "Contagion Live",
+      "url": "https://contagionlive.com/view/measles-update-december-18-2026"
+    },
+    {
+      "rank": 4,
+      "headline": "Afghan polio cases more than double as Taliban bar women from vaccination drive",
+      "headlineZh": "阿富汗脊灰病例增至一倍以上，塔利班禁止女性参与接种活动",
+      "section": "Vaccines and Public Health",
+      "type": "Policy",
+      "summary": "A campaign that began December 14 in Paktia, Paktika, Khost and Ghazni, extending to Kandahar, Helmand, Zabul and Uruzgan, went ahead without female vaccinators, who have been removed from teams, AP reported. WHO counts 50 wild poliovirus cases in Afghanistan by December 6, up from 21 last year, against 12 in Pakistan (30 last year), and says it is assessing the operational implications while UNICEF talks with the authorities.",
+      "summaryZh": "美联社报道，12月14日在帕克蒂亚、帕克蒂卡、霍斯特和加兹尼启动、随后扩展至坎大哈、赫尔曼德、扎布尔和乌鲁兹甘的接种活动中，女性接种员已被撤出团队。WHO统计，截至12月6日阿富汗报告50例野生脊灰病毒病例，去年为21例，巴基斯坦为12例（去年30例）；WHO表示正在评估对行动的影响，联合国儿童基金会正与当局沟通。",
+      "source": "AP via OPB",
+      "url": "https://www.opb.org/article/2026/12/14/afghanistan-s-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/"
+    },
+    {
+      "rank": 5,
+      "headline": "China offers free flu shots to rural schoolchildren and adults aged 65 and over",
+      "headlineZh": "中国为农村义务教育阶段学生和65岁及以上老人免费接种流感疫苗",
+      "section": "Influenza Virus Vaccines",
+      "type": "Policy",
+      "summary": "At a National Health Commission press conference on December 14, China CDC researcher An Zhijie said rural compulsory-education students and rural residents aged 65 and over can receive one free dose of trivalent split-virion influenza vaccine. Employee medical insurance personal accounts can now pay for vaccination of insured workers and their insured close relatives, trade union funds will support gig workers, and most community and township health centers offer weekend vaccination.",
+      "summaryZh": "在12月14日国家卫生健康委新闻发布会上，中国疾控中心研究员安志杰表示，农村地区义务教育阶段学生和65岁及以上老年人可免费接种一剂三价流感病毒裂解疫苗。职工医保个人账户可支付参保人及其参保近亲属的接种费用，工会经费将支持新就业形态劳动者接种，多数社区卫生服务中心和乡镇卫生院提供周末接种服务。",
+      "source": "The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34695518"
+    },
+    {
+      "rank": 6,
+      "headline": "OpenAI Foundation commits US$77.1 million to an African-led TB vaccine consortium",
+      "headlineZh": "OpenAI基金会向非洲主导的结核病疫苗联盟投入7,710万美元",
+      "section": "Vaccines Against Tropical and Other Infectious Diseases",
+      "type": "Funding",
+      "summary": "Announced December 17, the roughly R1.3 billion grant funds a 36-month program from January 11, 2027, led by the University of Cape Town and the Africa Health Research Institute with 13 institutions in six countries. It aims to take three candidates into human trials within three years (the South African mRNA vaccine TITAN, an adjuvanted subunit vaccine and a second mRNA vaccine), with AI applied across discovery, design, manufacturing and trials.",
+      "summaryZh": "这笔约13亿兰特的资助于12月17日宣布，支持一个自2027年1月11日起为期36个月的项目，由开普敦大学和非洲健康研究所牵头，联合六个国家的13家机构。项目目标是在三年内将三款候选疫苗推进至人体试验（南非mRNA疫苗TITAN、一款佐剂亚单位疫苗和另一款mRNA疫苗），并在发现、设计、生产和试验中应用人工智能。",
+      "source": "UCT News",
+      "url": "https://www.news.uct.ac.za/article/-2026-12-17-south-african-led-consortium-gets-r13bn-for-new-tb-vaccines-1"
+    },
+    {
+      "rank": 7,
+      "headline": "GAO report documents falling US hepatitis B birth-dose coverage",
+      "headlineZh": "GAO报告显示美国乙肝疫苗出生剂量接种率下降",
+      "section": "Hepatitis Virus Vaccines",
+      "type": "Policy",
+      "summary": "Released December 16, GAO-27-109044 cites data showing birth-dose coverage fell from 76% in 2018 to 66% in the first half of 2026 across 1.3 million births, and notes that a dose within 12 hours of birth is up to 75% effective against perinatal transmission, while up to 90% of infants infected in their first year develop chronic infection. The report follows CDC's December 2025 narrowing of the universal birth-dose recommendation, which a federal court stayed in March 2026, and makes no recommendations.",
+      "summaryZh": "12月16日发布的GAO-27-109044报告引用数据显示，在130万例出生中，出生剂量接种率从2018年的76%降至2026年上半年的66%；出生后12小时内接种预防围产期传播的有效性最高可达75%，而一岁内感染的婴儿中多达90%会发展为慢性感染。该报告发布之际，CDC已于2025年12月收窄普遍出生剂量建议，联邦法院于2026年3月暂缓了这一调整；报告未提出建议。",
+      "source": "CIDRAP",
+      "url": "https://www.cidrap.umn.edu/childhood-vaccines/gao-highlights-data-supporting-hepatitis-b-vaccine-birth-dose"
+    },
+    {
+      "rank": 8,
+      "headline": "Revamped US vaccine injury commission elects vaccine-critical leaders",
+      "headlineZh": "改组后的美国疫苗伤害委员会选出对疫苗持批评立场的领导人",
+      "section": "Vaccines and Public Health",
+      "type": "Policy",
+      "summary": "The Advisory Commission on Childhood Vaccines, which advises HHS on the Vaccine Injury Compensation Program, held four back-to-back meetings on December 17, its first in nearly a year, and elected Theresa Wrangham of the National Vaccine Information Center as chair and pediatrician Lawrence Palevsky as vice-chair. The panel now includes five new HHS appointees; no changes to the Vaccine Injury Table were voted on, although the commission can recommend adding conditions such as autism.",
+      "summaryZh": "负责就疫苗伤害补偿计划向HHS提供建议的儿童疫苗咨询委员会于12月17日连续召开四场会议，为近一年来首次开会，选举国家疫苗信息中心的Theresa Wrangham为主席、儿科医生Lawrence Palevsky为副主席。该委员会现有五名HHS新任命成员；会议未就疫苗伤害表的修改进行表决，但委员会有权建议增列自闭症等疾病。",
+      "source": "CIDRAP",
+      "url": "https://www.cidrap.umn.edu/childhood-vaccines/vaccine-committee-remade-rfk-jr-elects-leaders-who-have-made-false-claims-about"
+    },
+    {
+      "rank": 9,
+      "headline": "CEPI awards up to US$8.6 million to advance IAVI's single-dose Lassa vaccine",
+      "headlineZh": "CEPI拨款最多860万美元推进IAVI单剂拉沙热疫苗",
+      "section": "Vaccines Against Tropical and Other Infectious Diseases",
+      "type": "Funding",
+      "summary": "The December 14 award supports technology transfer of manufacturing for rVSVΔG-LASV-GPC to German CDMO IDT Biologika, a formulation that stays stable for a month refrigerated, and regulatory engagement, alongside the ongoing phase 2a IAVI C105 trial in Ghana, Nigeria and Liberia. Lassa causes an estimated 100,000 to 300,000 infections and about 5,000 deaths a year in West Africa, and no vaccine is licensed.",
+      "summaryZh": "CEPI于12月14日宣布的资助用于将rVSVΔG-LASV-GPC生产工艺转移至德国合同生产商IDT Biologika、开发可冷藏稳定一个月的制剂并开展监管沟通，IAVI C105 2a期试验正在加纳、尼日利亚和利比里亚进行。拉沙热在西非每年估计导致10万至30万例感染和约5,000例死亡，目前尚无获批疫苗。",
+      "source": "CEPI",
+      "url": "https://cepi.net/new-86-million-award-advance-lassa-fever-vaccine-candidate"
+    },
+    {
+      "rank": 10,
+      "headline": "Pfizer exercises second field option on Novavax's Matrix-M adjuvant",
+      "headlineZh": "辉瑞行使Novavax Matrix-M佐剂第二个领域选择权",
+      "section": "Vaccine Design, Development, and Delivery",
+      "type": "Industry",
+      "summary": "Novavax said on December 15 that Pfizer has designated a second field under its non-exclusive Matrix-M license, and the companies amended the agreement to expand the licensed field, which was not disclosed. Novavax received US$30 million upfront in January 2026, gets no new upfront payment, and remains eligible for up to US$500 million in milestones plus tiered royalties in the high mid-single digits.",
+      "summaryZh": "Novavax于12月15日表示，辉瑞已根据其Matrix-M非独家许可指定第二个应用领域，双方修订协议扩大了许可领域，具体领域未披露。Novavax已于2026年1月收到3,000万美元首付款，此次无新增首付款，仍有资格获得最高5亿美元里程碑付款及中个位数偏高的分级特许权使用费。",
+      "source": "Novavax via BioSpace",
+      "url": "https://biospace.com/press-releases/novavax-announces-that-pfizer-has-exercised-its-second-field-option-under-matrix-m-adjuvant-license-agreement"
+    },
+    {
+      "rank": 11,
+      "headline": "FDA clears IND for Everest Medicines' AI-designed personalized mRNA cancer vaccine",
+      "headlineZh": "FDA批准云顶新耀人工智能设计的个体化mRNA癌症疫苗临床试验申请",
+      "section": "Nucleic Acid (DNA and mRNA) Vaccines",
+      "type": "Regulatory",
+      "summary": "On December 18, the FDA cleared Everest Medicines' IND for EVM16, an LNP-delivered mRNA therapy encoding 30 patient-specific neoantigens selected by its EVER-NEO-1 algorithm, enabling the global phase 1 EVM16C101 trial. The study will test EVM16 alone and with pembrolizumab after surgery in solid tumors such as non-small cell lung cancer.",
+      "summaryZh": "12月18日，FDA批准云顶新耀（Everest Medicines）EVM16的IND申请，该疗法经脂质纳米颗粒递送编码30个患者特异性新抗原的mRNA，新抗原由EVER-NEO-1算法筛选，获批后将开展全球1期EVM16C101试验。该研究将在非小细胞肺癌等实体瘤术后评估EVM16单药及联合帕博利珠单抗。",
+      "source": "BioPharm International",
+      "url": "https://biopharminternational.com/view/fda-clears-ind-for-everest-medicines-personalized-mrna-neoantigen-therapy-evm16"
+    },
+    {
+      "rank": 12,
+      "headline": "Brazil distributes new mpox vaccine doses and seeks 127,000 more through PAHO",
+      "headlineZh": "巴西分发新一批猴痘疫苗，并通过泛美卫生组织申请12.7万剂",
+      "section": "Vaccines and Public Health",
+      "type": "Market",
+      "summary": "Brazil's Health Ministry began distributing 25,000 Bavarian Nordic doses on December 18, with a first round of 13,120 doses to 18 states for people living with HIV whose CD4 counts are below 200. It has requested 127,000 more doses through PAHO's Revolving Fund, with deliveries expected from January, as the country has recorded about 3,000 cases in 2026.",
+      "summaryZh": "巴西卫生部于12月18日开始分发2.5万剂Bavarian Nordic疫苗，首批13,120剂发往18个州，用于CD4计数低于200的HIV感染者。该部已通过泛美卫生组织周转基金申请另外12.7万剂，预计1月起交付；巴西2026年已报告约3,000例病例。",
+      "source": "WKZO",
+      "url": "https://wkzo.com/2026/12/18/brazil-starts-distributing-new-mpox-vaccines-requests-127000-more-doses/"
+    },
+    {
+      "rank": 13,
+      "headline": "WHO opens consultation on vaccinating camels against MERS-CoV",
+      "headlineZh": "WHO启动骆驼接种MERS冠状病毒疫苗技术磋商",
+      "section": "Veterinary Vaccines",
+      "type": "Policy",
+      "summary": "WHO, FAO, WOAH and CEPI began a technical consultation on December 14, running to January 15, 2027, on camel vaccination as a One Health measure against MERS-CoV spillover, with expert meetings on December 14 and 16 and a public discussion in January. Experimental camel vaccines have reduced infection or viral shedding, no human vaccine is licensed, and 2,646 human cases (2,233 in Saudi Arabia) and 966 deaths have been reported since 2012.",
+      "summaryZh": "WHO、联合国粮农组织、世界动物卫生组织和CEPI于12月14日启动技术磋商，持续至2027年1月15日，探讨将骆驼接种作为“同一健康”措施以减少MERS冠状病毒溢出，12月14日和16日举行专家会议，1月进行公开讨论。实验性骆驼疫苗已显示可减少感染或病毒排出，目前尚无获批的人用疫苗，自2012年以来全球报告2,646例人类病例（沙特阿拉伯2,233例）和966例死亡。",
+      "source": "Open Magazine",
+      "url": "https://openthemagazine.com/world/why-does-the-who-want-to-vaccinate-camels-to-protect-humans"
+    }
+  ],
+  "angles": [
+    {
+      "title": "Next-generation tuberculosis vaccines: mRNA, adjuvanted subunit and AI-guided antigen design",
+      "rationale": "A new US$77.1 million consortium plans to take two mRNA candidates and one adjuvanted subunit candidate into human trials within three years, creating demand for work on correlates of protection and head-to-head platform comparisons.",
+      "titleZh": "新一代结核病疫苗：mRNA、佐剂亚单位与人工智能辅助抗原设计",
+      "rationaleZh": "一个7,710万美元的新联盟计划在三年内将两款mRNA候选疫苗和一款佐剂亚单位候选疫苗推进至人体试验，亟需关于保护相关指标和平台头对头比较的研究。"
+    },
+    {
+      "title": "One Health vaccination of animal reservoirs to prevent zoonotic spillover",
+      "rationale": "WHO's MERS-CoV camel consultation asks how close animal vaccines are to field use and how much human disease they could prevent, questions that apply equally to other reservoir species.",
+      "titleZh": "动物宿主的“同一健康”疫苗接种与人畜共患病溢出预防",
+      "rationaleZh": "WHO关于骆驼MERS冠状病毒疫苗的磋商提出了动物疫苗距离现场使用还有多远、能预防多少人类疾病等问题，这些问题同样适用于其他宿主物种。"
+    },
+    {
+      "title": "Thermostable formulations and technology transfer for outbreak vaccines",
+      "rationale": "CEPI's Lassa award pairs a fridge-stable formulation with manufacturing transfer, and the Bundibugyo trials in conflict-affected DRC show how logistics shape how fast candidates reach affected communities.",
+      "titleZh": "疫情应对疫苗的耐热制剂与技术转移",
+      "rationaleZh": "CEPI的拉沙热资助将可冷藏稳定的制剂与生产技术转移结合，而在冲突影响下的刚果（金）开展的本迪布焦试验表明，物流条件决定候选疫苗多快能抵达受影响社区。"
+    },
+    {
+      "title": "Adjuvant licensing and next-generation saponin adjuvants",
+      "rationale": "Pfizer's expanded Matrix-M license signals cross-company demand for proven adjuvants, inviting studies on mechanisms of action, dose sparing and pairing with new antigens.",
+      "titleZh": "佐剂授权与新一代皂苷佐剂",
+      "rationaleZh": "辉瑞扩大Matrix-M许可表明业界对成熟佐剂存在跨公司需求，值得开展作用机制、剂量节约及与新抗原组合的研究。"
+    },
+    {
+      "title": "Financing and delivery models to raise influenza vaccine uptake in priority groups",
+      "rationale": "China's free doses for rural children and older adults, combined with insurance-account and union funding, offer a natural experiment for coverage and equity research.",
+      "titleZh": "提高重点人群流感疫苗接种率的筹资与服务模式",
+      "rationaleZh": "中国为农村儿童和老年人提供免费疫苗，并结合医保个人账户和工会经费支付，为接种率和公平性研究提供了天然实验。"
+    }
+  ],
+  "createdAt": "2026-12-21T01:50:24Z"
+}
