@@ -170,8 +170,10 @@ button,select,input{font:inherit;font-size:16px}
 <style>
 .foot{padding-block:24px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 .foot p{margin:0;max-width:80ch}
+.foot #views{margin-top:6px}
 </style>
-<div class="wrap"><p data-zh="每次雷达定时任务运行后自动更新。内容来自网络来源，引用前请核对原文链接。">Updated automatically after each run of the radar scheduled task. Items come from web sources; check each link before citing it.</p></div>
+<div class="wrap"><p data-zh="每次雷达定时任务运行后自动更新。内容来自网络来源，引用前请核对原文链接。">Updated automatically after each run of the radar scheduled task. Items come from web sources; check each link before citing it.</p>
+<p id="views" hidden><span data-zh="累计浏览量：">Total views: </span><b id="vcount"></b></p></div>
 </footer>
 
 <script>
@@ -417,6 +419,20 @@ let timer = setTimeout(() => { if (state === 'loading') { state = 'error'; rende
   render();
 })();
 }
+</script>
+<script data-goatcounter="https://vaccines.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+fetch('https://vaccines.goatcounter.com/counter/TOTAL.json')
+  .then(r => r.ok ? r.json() : null)
+  .then(d => {
+    if (!d || d.count == null) return;
+    const c = typeof d.count === 'number' ? d.count.toLocaleString() : String(d.count).trim();
+    if (!c) return;
+    document.getElementById('vcount').textContent = c;
+    document.getElementById('views').hidden = false;
+  })
+  .catch(() => {});
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
